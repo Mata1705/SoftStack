@@ -1,0 +1,24 @@
+.home {
+  padding: 2rem 1rem;
+  text-align: center;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.home__title { margin: 0; }
+
+.home__subtitle { margin-top: 0.5rem; color: #9CA3AF; }
+
+.home__actions { margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center; }
+
+.btn {
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #FFFFFF;
+  background: transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btn:hover { border-color: #8B5CF6; color: #8B5CF6; }
